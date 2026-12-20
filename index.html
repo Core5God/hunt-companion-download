@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0c1412">
+<title>猎场助手 Hunt Companion | BEASTLE 独立开发</title>
+<meta name="description" content="专为《猎杀：对决 1896》玩家设计的 Windows 工具。Tab 自动识别猎场、准星、英俄语音翻译、精彩回放、屏幕调色和战绩入口。">
+<meta property="og:title" content="猎场助手 · Hunt Companion">
+<meta property="og:description" content="按 Tab 看点位，听懂队友报点，打完一局剪好回放。Windows 10 / 11 x64。">
+<meta property="og:image" content="https://core5god.github.io/hunt-companion-download/assets/bayou.webp">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="./assets/mark.svg">
+<link rel="preload" as="image" href="./assets/bayou.webp">
+<link rel="stylesheet" href="./style.css">
+<script src="./site.js" defer></script>
+</head>
+<body id="top">
+<svg aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg">
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 3h9v9H2zm11 0h9v9h-9zM2 14h9v8H2zm11 0h9v8h-9z"/></symbol>
+<symbol id="atlas" viewBox="0 0 24 24"><path d="M2.5 5.5 9 3l6 2.5L21.5 3v15.5L15 21l-6-2.5L2.5 21ZM9 3v15.5m6-13V21"/></symbol>
+<symbol id="mic" viewBox="0 0 24 24"><path d="M2 10v4m5-9v14m5-17v20m5-15v10m5-7v4"/></symbol>
+<symbol id="sight" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="1"/><path d="M12 1v6m0 10v6M1 12h6m10 0h6"/></symbol>
+<symbol id="film" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m10 8 6 4-6 4z"/></symbol>
+<symbol id="sliders" viewBox="0 0 24 24"><path d="M2 5h4m4 0h12M2 12h12m4 0h4M2 19h6m4 0h10"/><circle cx="8" cy="5" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="10" cy="19" r="2"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+<symbol id="open" viewBox="0 0 24 24"><path d="M9 3H3v6m12-6h6v6m-6 12h6v-6m-12 6H3v-6"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+</svg>
+<a href="#features" class="skip">跳到功能介绍</a>
+<header><div class="wrap topbar">
+<a class="brand" href="#top"><img src="./assets/mark.svg" alt="" width="40" height="40"><span>猎场助手<small>HUNT COMPANION</small></span></a>
+<nav aria-label="主导航"><a href="#features">功能一览</a><a href="#guide">快速上手</a><a href="#faq">常见问题</a><a href="#developer">开发者</a></nav>
+<a class="navdl" href="./download/HuntCompanion-1.4.4-x64.msi" download><svg aria-hidden="true"><use href="#down"/></svg>下载助手</a>
+</div></header>
+<main>
+<section class="hero" aria-labelledby="title">
+<div class="wrap heroInner">
+<div class="kicker"><span class="ornament"></span> HUNT COMPANION</div>
+<h1 id="title">猎场助手</h1>
+<p>为《猎杀：对决 1896》玩家打造的桌面工具。<br>开图看点位，听懂队友报点，赛后剪好每一次击杀。</p>
+<div class="heroActions">
+<a class="gold" href="./download/HuntCompanion-1.4.4-x64.msi" download><svg aria-hidden="true"><use href="#windows"/></svg>下载 Windows 版</a>
+<a class="more" href="#features">看看功能<svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+<div class="meta"><span>v1.4.4</span><i></i>Windows 10 / 11 · x64<i></i>796 KiB</div>
+</div>
+</section>
+<section class="showcase wrap" id="features" aria-label="功能一览">
+<div class="tabs" role="tablist" aria-label="功能预览">
+<button role="tab" id="mapTab" aria-controls="mapPanel" aria-selected="true"><svg><use href="#atlas"/></svg>猎场地图</button>
+<button role="tab" id="voiceTab" aria-controls="voicePanel" aria-selected="false"><svg><use href="#mic"/></svg>语音翻译</button>
+<button role="tab" id="reticleTab" aria-controls="reticlePanel" aria-selected="false"><svg><use href="#sight"/></svg>准星库</button>
+<button role="tab" id="replayTab" aria-controls="replayPanel" aria-selected="false"><svg><use href="#film"/></svg>精彩回放</button>
+<button role="tab" id="colorTab" aria-controls="colorPanel" aria-selected="false"><svg><use href="#sliders"/></svg>屏幕调色</button>
+</div>
+<article role="tabpanel" id="mapPanel" aria-labelledby="mapTab">
+<div class="description"><div class="eyebrow">01 <b></b> 猎场地图</div><h2>开图，跟上这一局</h2><p>按下 Tab，助手会比对四张猎场的地形，只叠加你勾选的点位。再次按下就收起，无需来回切桌面。</p><div class="keys"><kbd>PgUp</kbd> <kbd>PgDn</kbd> 手动换图<br><kbd>End</kbd> 单独收起点位</div><button class="smallLink" data-view="switch" data-label="地图自动识别设置">查看换图设置 <svg><use href="#arrow"/></svg></button></div>
+<button class="shot" data-view="map" data-label="劳森三角洲的猎场地图与点位" aria-label="放大查看猎场地图界面"><img src="./assets/map.webp" alt="劳森三角洲的猎场地图与点位" width="1230" height="805" ><span><svg><use href="#open"/></svg></span></button>
+</article>
+<article role="tabpanel" id="voicePanel" aria-labelledby="voiceTab" hidden>
+<div class="description"><div class="eyebrow">02 <b></b> 语音翻译</div><h2>听懂队友的报点</h2><p>把英语、俄语通讯转成中文。译文显示在准星下方，随语音更新，停顿后渐隐。语音识别和翻译都在本机完成。</p><div class="keys">首次开启按需下载模型。<br>需要 VB-CABLE 分流游戏通讯。</div><a class="smallLink" href="#audio">查看语音设置 <svg><use href="#arrow"/></svg></a></div>
+<button class="shot" data-view="voice" data-label="语音翻译设置与译文示例" aria-label="放大查看语音翻译界面"><img src="./assets/voice.webp" alt="语音翻译设置与译文示例" width="1230" height="805" loading="lazy"><span><svg><use href="#open"/></svg></span></button>
+</article>
+<article role="tabpanel" id="reticlePanel" aria-labelledby="reticleTab" hidden>
+<div class="description"><div class="eyebrow">03 <b></b> 准星库</div><h2>瞄准时，留一个参考</h2><p>从开发者推荐、弓弩样式或简洁圆点中选一款，点选即生效。可以预览按住鼠标时的变化，用顶栏开关随时隐藏。</p><div class="keys">内置白点双翼样式。<br>无需安装 Crosshair X。</div></div>
+<button class="shot" data-view="reticle" data-label="开发者推荐准星的原尺寸和按住效果" aria-label="放大查看准星库界面"><img src="./assets/reticle.webp" alt="开发者推荐准星的原尺寸和按住效果" width="1230" height="805" loading="lazy"><span><svg><use href="#open"/></svg></span></button>
+</article>
+<article role="tabpanel" id="replayPanel" aria-labelledby="replayTab" hidden>
+<div class="description"><div class="eyebrow">04 <b></b> 精彩回放</div><h2>把击杀片段发给队友</h2><p>按时间整理 NVIDIA Highlights 的击杀和死亡片段。点「复制视频」就能粘贴到聊天窗口，也可以勾选几段合成一条回放。</p><div class="keys">单段删除需确认，原片移入回收站。<br>快剪需另装 FFmpeg。</div><a class="smallLink" href="#highlights">怎么找到录像 <svg><use href="#arrow"/></svg></a></div>
+<button class="shot" data-view="replay" data-label="回放操作界面，片段使用演示插画" aria-label="放大查看精彩回放界面"><img src="./assets/replay.webp" alt="回放操作界面，片段使用演示插画" width="1230" height="805" loading="lazy"><span><svg><use href="#open"/></svg></span></button>
+</article>
+<article role="tabpanel" id="colorPanel" aria-labelledby="colorTab" hidden>
+<div class="description"><div class="eyebrow">05 <b></b> 屏幕调色</div><h2>按天气切换明暗</h2><p>对照原画预览，再为晴天、阴雨和夜图选择亮度。多屏环境只调主屏，避免副屏跟着变色。</p><div class="keys"><kbd>F1</kbd> 恢复原始亮度<br><kbd>F2</kbd> 至 <kbd>F4</kbd> 切换天气预设</div></div>
+<button class="shot" data-view="color" data-label="屏幕调色的预览对比图" aria-label="放大查看屏幕调色界面"><img src="./assets/color.webp" alt="屏幕调色的预览对比图" width="1230" height="805" loading="lazy"><span><svg><use href="#open"/></svg></span></button>
+</article>
+<div class="ledger"><span>战绩入口</span><p>在助手里打开 Bayou Ledger，关联 Steam 档案后查看在线战绩。</p><a href="#stats">登录说明 <svg><use href="#arrow"/></svg></a></div>
+</section>
+<section id="guide"><div class="wrap">
+<div class="sectionName"><h2>快速上手</h2><small>GET STARTED</small></div>
+<ol>
+<li><h3>安装助手</h3><p>在 Windows 电脑上运行安装包，按需勾选桌面快捷方式。更新前，右键托盘图标选择「退出猎场助手」。</p></li>
+<li><h3>选好常用功能</h3><p>顶栏点名称进页面，旁边的开关负责启停。先勾选地图点位，再打开地图叠加。语音和回放可稍后设置。</p><button class="smallLink" data-view="welcome" data-label="首次使用的快速上手窗口">查看首次启动界面 <svg><use href="#arrow"/></svg></button></li>
+<li><h3>回到游戏</h3><p>推荐无边框窗口，保持地图完整显示。助手点 × 收进托盘，已启用的功能继续运行。按 End 可单独隐藏点位。</p></li>
+</ol></div></section>
+<section class="wrap qa" id="faq">
+<div class="sectionName"><h2>常见问题</h2><small>FIELD NOTES</small></div>
+<div class="questions">
+<details id="checksum"><summary>安装包多大，如何核对文件？</summary><p>主程序为 Windows 10 / 11 64 位 MSI 安装包，大小 815,104 字节。使用 .NET Framework 4.8 和 <a href="https://developer.microsoft.com/microsoft-edge/webview2/" target="_blank" rel="noreferrer">Microsoft Edge WebView2</a>。安装包尚未数字签名，请核对来源，保留系统安全保护。</p><p>在文件所在目录打开 PowerShell，运行下面的命令，核对输出值。</p><code>Get-FileHash .\HuntCompanion-1.4.4-x64.msi -Algorithm SHA256</code><code>EF5AC227647C1AD9CD9483C5DD022771BD681FDE6DAB214F1342D91CAF75EA8E</code></details>
+<details id="mapHelp"><summary>开图后没有点位，或点位没有消失怎么办？</summary><p>先确认地图开关和勾选项，再恢复游戏里的完整地图。按 Tab 后 4 秒内或点位显示时，用 PgUp / PgDn 手动切换猎场。画面无法识别时，手动点位最多显示约 8 秒。按 End 随时收起，也能在「设置与校准」改用按键模式。</p></details>
+<details id="audio"><summary>语音翻译会上传录音吗？</summary><p>语音和译文留在本机。第一次开启下载约 571 MB 的组件，检测到 NVIDIA 驱动时合计约 1.61 GB。后续升级可复用。需要单独安装 <a href="https://vb-audio.com/Cable/" rel="noreferrer" target="_blank">VB-CABLE</a>。</p><p>游戏主声音保留耳机，在游戏「通讯」中把声音输出设备设为 CABLE Input。Windows 录制设备中，将 CABLE Output 的「侦听此设备」播放到耳机。麦克风保持原来的设备。</p></details>
+<details id="highlights"><summary>回放里没找到视频怎么办？</summary><p>先检查 NVIDIA Highlights 是否开启并已生成《猎杀》的视频文件。首次进入回放会搜索常用目录，找不到时选择实际保存亮点的文件夹。仅浏览和复制原片不需要剪辑软件，快剪需另装 <a href="https://ffmpeg.org/download.html" target="_blank" rel="noreferrer">FFmpeg 和 ffprobe</a>。</p></details>
+<details id="stats"><summary>战绩怎么登录？</summary><p>在助手里进入「战绩」，按提示关联个人档案。需要验证时，请核对 Steam 登录页域名为 steamcommunity.com。战绩数据由 Bayou Ledger 提供，登录和查看需要联网。</p></details>
+<details id="privacy"><summary>地图识别会读取哪些内容？</summary><p>自动模式在游戏处于前台、按下地图键后和标记显示期间，只在本机比对地图内框，画面不存盘、不上传。按键模式不读取画面。社区底图首次查看会联网加载，来自 <a href="https://hunt.kamille.ovh/maps/" target="_blank" rel="noreferrer">Hunt Kamille</a>。点位为静态参考，无法判断本局是否刷新。</p></details>
+</div></section>
+<section class="wrap ending">
+<div><h2>猎场助手 <small>v1.4.4</small></h2><p>Windows 10 / 11 · 64 位 · 796 KiB</p></div>
+<div class="actions"><a href="#checksum" class="verify">查看文件校验值</a><a class="gold" href="./download/HuntCompanion-1.4.4-x64.msi" download><svg><use href="#down"/></svg>下载安装包</a></div>
+</section>
+</main>
+<footer id="developer"><div class="wrap">
+<div class="credit"><img src="./assets/mark.svg" alt="" width="30" height="30"><span>BEASTLE</span> / 独立开发</div>
+<a href="https://github.com/Core5God/hunt-companion-download" target="_blank" rel="noreferrer">GitHub ↗</a>
+<p>猎场助手为独立开发的第三方工具，与 Crytek 无官方关联。外部叠加存在账号风险，使用前请确认游戏当前规则。游戏名称和相关商标归各自权利人所有。</p>
+</div></footer>
+<dialog id="viewer" aria-label="界面大图"><form method="dialog"><button aria-label="关闭大图"><svg><use href="#close"/></svg></button></form><img id="full" alt=""><p id="caption"></p></dialog>
+</body></html>
