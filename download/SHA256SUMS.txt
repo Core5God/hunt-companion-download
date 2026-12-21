@@ -1,1 +1,1 @@
-ef5ac227647c1ad9cd9483c5dd022771bd681fde6dab214f1342d91caf75ea8e  HuntCompanion-1.4.4-x64.msi
+579db021a08a915c105ac786c231e43bc0c68f4c17386bdfa83d33a7c739bf3b  HuntCompanion-1.4.8-x64.msi

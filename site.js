@@ -1,5 +1,14 @@
 'use strict';
 const tabs = [...document.querySelectorAll('[role="tab"]')];
+const locale = document.getElementById('locale');
+const alternate = new URL(locale.href);
+function syncLocale() {
+  const selected = tabs.find(tab => tab.getAttribute('aria-selected') === 'true');
+  if (selected && selected !== tabs[0]) alternate.searchParams.set('view',selected.id.slice(0,-3));
+  else alternate.searchParams.delete('view');
+  alternate.hash = location.hash;
+  locale.href = alternate.href;
+}
 function activate(tab) {
   for (const item of tabs) {
     const active = item === tab;
@@ -7,6 +16,7 @@ function activate(tab) {
     item.setAttribute('aria-selected', String(active));
     document.getElementById(item.getAttribute('aria-controls')).hidden = !active;
   }
+  syncLocale();
 }
 for (const [i, tab] of tabs.entries()) {
   tab.addEventListener('click', () => activate(tab));
@@ -19,7 +29,18 @@ for (const [i, tab] of tabs.entries()) {
     target.focus();
   });
 }
-activate(tabs[0]);
+const initial = new URL(location.href).searchParams.get('view');
+activate(tabs.find(tab => tab.id === initial + 'Tab') || tabs[0]);
+
+const support = document.getElementById('support');
+document.querySelector('[data-coffee]').addEventListener('click', () => support.showModal());
+support.addEventListener('click', event => {
+  if (event.target !== support) return;
+  const box = support.getBoundingClientRect();
+  if (event.clientX < box.left || event.clientX > box.right ||
+      event.clientY < box.top || event.clientY > box.bottom) support.close();
+});
+window.addEventListener('hashchange', syncLocale);
 
 const viewer = document.getElementById('viewer');
 const full = document.getElementById('full');

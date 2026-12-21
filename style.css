@@ -136,3 +136,71 @@ h1{margin:9px 0 12px;font-size:clamp(46px,13.7vw,68px);letter-spacing:.055em}
 .eyebrow{font-size:12px}h2{font-size:26px}footer p{font-size:12px}.ending h2{font-size:25px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.navActions{display:flex;gap:20px;align-items:center}
+#locale{display:grid;place-items:center;min-width:44px;min-height:44px;font:600 14px/1.3 system-ui,"Microsoft YaHei UI",sans-serif;color:#e0e5da}
+#locale:hover{color:var(--brass)}
+.meta a{color:#f1c891;letter-spacing:.01em;text-decoration:underline;text-decoration-color:#c9955f77;text-underline-offset:4px}
+.meta a:hover{text-decoration-color:currentColor}
+.heroActions{gap:18px}
+.coffee{border:1px solid #c6a26cb3;border-radius:3px;min-height:51px;padding:10px 20px;background:#1c1a14a8;font-weight:600;color:#f8d59f}
+.coffee:hover{background:#34291b;border-color:var(--brass);color:#ffdc9e}
+.coffee svg{transform:none;width:21px;height:21px}
+#support{width:min(92%,410px);padding:38px 30px 30px;border-color:#806645}
+#support h2{font-size:26px;line-height:1.25}
+#support p{padding:14px 0 20px;line-height:1.9;color:#d4d9cf;font-size:15px}
+#support small{display:block;color:#a6b1ac;border-top:1px solid var(--line);padding-top:18px}
+.supportIcon{display:grid;place-items:center;color:var(--brass);margin-bottom:15px}
+.supportIcon svg{width:36px;height:36px;stroke-width:1.4}
+.releases{border-bottom:1px solid var(--line);padding-bottom:63px}
+.releases summary span{display:flex;align-items:baseline;gap:24px}
+.releases summary small{font:600 14px Consolas,monospace;color:var(--brass);letter-spacing:.04em}
+.releaseInfo{font:13px/1.5 system-ui,sans-serif;color:#a2b4ab;margin-bottom:12px}
+.releases p+p{margin-top:6px}
+.releases p{font-size:15px;line-height:1.8}
+html:lang(en){--serif:Georgia,"Times New Roman",serif}
+html:lang(en) body{font-family:"Segoe UI",system-ui,sans-serif}
+html:lang(en) h1{font-size:clamp(58px,6vw,94px);line-height:1.12;letter-spacing:-.035em}
+html:lang(en) h2,html:lang(en) .brand span,html:lang(en) nav,html:lang(en) .tabs button{letter-spacing:0}
+html:lang(en) .brand span{font-size:19px}
+html:lang(en) h2{line-height:1.24}
+html:lang(en) .hero p{letter-spacing:0;line-height:1.7}
+html:lang(en) .description p,html:lang(en) .qa p,html:lang(en) li p{line-height:1.7}
+@media(max-width:960px){
+ nav{gap:16px;font-size:13px}.navActions{gap:13px}
+ html:lang(en) .brand span{font-size:17px}
+ .navdl{padding:6px 10px}
+}
+@media(max-width:830px){nav{display:none}}
+@media(max-width:760px){
+ html:lang(en) h1{font-size:clamp(32px,9.2vw,58px)}
+ .releases{padding-bottom:44px}
+ .releases summary span{gap:12px}
+ html:lang(en) .hero p{max-width:410px}
+}
+@media(max-width:540px){
+ .navActions{gap:10px}.heroActions{gap:10px;width:100%}
+ .heroActions>*{min-height:46px;white-space:nowrap;font-size:14px;gap:8px;padding:10px 13px}
+ .heroActions .coffee{background:#2c241980}
+ .heroActions .coffee svg{width:18px;height:18px}
+ .meta{font-size:11px;gap:8px;flex-wrap:wrap}
+ html:lang(en) .heroActions>*{font-size:13px;padding:10px 9px;letter-spacing:0;gap:6px}
+ html:lang(en) .tabs button{font-size:11px}
+ .releases summary{gap:10px;line-height:1.5}
+ .releases summary small{font-size:12px}
+ .navdl{font-size:12px}#locale{font-size:13px}
+ html:lang(en) .brand span{font-size:15px}
+}
+@media(max-width:400px){
+ .navdl svg{display:none}.navActions{gap:7px}.navdl{padding:6px 8px}
+ .heroActions>*{padding-inline:9px;font-size:13px;gap:5px}
+ .heroActions .gold svg{display:none}
+ .meta{gap:7px;letter-spacing:-.02em;font-size:11.5px}
+ html:lang(en) .brand img{width:26px}
+ .actions{gap:13px}.actions .gold{padding-inline:10px;font-size:14px}
+}
+@media(max-width:355px){
+ .heroActions{gap:7px}
+ html:lang(en) .heroActions>*{font-size:12px;padding-inline:6px}
+ .meta{font-size:10px;gap:5px}
+ html:lang(en) .brand span{font-size:14px}
+}
