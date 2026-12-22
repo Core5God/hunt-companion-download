@@ -2,12 +2,23 @@
 
 [中文官网](https://core5god.github.io/hunt-companion-download/) · [English](https://core5god.github.io/hunt-companion-download/en.html) · [开发更新日志](https://core5god.github.io/hunt-companion-download/#changelog) · [Changelog](https://core5god.github.io/hunt-companion-download/en.html#changelog)
 
-[免费下载 Windows 版 / Download for Windows](https://core5god.github.io/hunt-companion-download/download/HuntCompanion-1.4.8-x64.msi) · [SHA256](download/SHA256SUMS.txt)
+[免费下载 Windows 版 / Download for Windows](https://core5god.github.io/hunt-companion-download/download/HuntCompanion-1.4.10-x64.msi) · [SHA256](download/SHA256SUMS.txt)
 
-BEASTLE 独立开发的《猎杀：对决 1896》桌面工具。支持猎场地图、准星、英俄语音翻译、精彩回放、屏幕调色和在线战绩入口。1.4.8 共用一个安装包，点击助手右上角的 EN 或中文可随时切换。个人免费使用，禁止倒卖。仓库只提供介绍页、演示素材和安装包。
+BEASTLE 独立开发的《猎杀：对决 1896》桌面工具。支持猎场地图、准星、英俄语音翻译、精彩回放、屏幕调色和在线战绩入口。1.4.10 共用一个安装包，点击助手右上角的 EN 或中文可随时切换。个人免费使用，禁止倒卖。仓库只提供介绍页、演示素材和安装包。
 
 适用于 Windows 10 / 11 x64。安装包未签名，安装前请核对文件来源和校验值，保留系统安全保护。使用外部叠加存在账号风险，请先确认游戏规则。与 Crytek 无官方关联。
 
 Hunt Companion is an independent Windows tool by BEASTLE for Hunt: Showdown 1896. One installer includes English and Chinese. Use the top-right language button to switch. Voice translation converts English and Russian into Chinese. Free for personal use. No resale.
 
 The Windows 10 / 11 x64 installer is unsigned. Check the source and checksum before installation and keep Windows security enabled. External overlays may put your account at risk. Check the current game rules before use. Unaffiliated with Crytek.
+
+## 1.4.10 · 2026-12-22
+
+[中文更新日志](https://core5god.github.io/hunt-companion-download/#v1-4-10) · [English release notes](https://core5god.github.io/hunt-companion-download/en.html#v1-4-10)
+
+- 安装时自选磁盘和目录。新语音组件跟随安装位置，已有的完整组件继续复用。
+- 新增 11 款可独立换色的社区准星。优化英俄报点翻译，支持罗技 MIXLINE。
+- 地图支持改键和演练，修复首次绘制异常。调色新增明基、高亮、电影和防雪盲。
+- Choose the installation drive and folder. New voice downloads follow the app. Complete existing packs are reused.
+- Pick from 11 new community crosshairs with individual colors. Voice translation now handles more Hunt callouts and supports Logitech MIXLINE.
+- Rebind and test the map key. Fixed an intermittent blank map on launch and added BenQ, Bright, Cinema and Anti-glare styles.
